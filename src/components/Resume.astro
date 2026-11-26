@@ -71,7 +71,7 @@ const eduEntry = experience.find(e => e.type === 'education');
               <div class="mb-6">
                 <h4 class="text-xs font-semibold tracking-widest uppercase text-slate-500 mb-3">Core Skills</h4>
                 <div class="flex flex-wrap gap-2">
-                  {['React', 'Node.js', 'TypeScript', 'Docker', 'K8s', 'PostgreSQL', 'AWS', 'Terraform'].map(skill => (
+                  {['React', 'Node.js', 'TypeScript', 'MongoDB', 'Docker', 'Redis'].map(skill => (
                     <span class="px-2.5 py-1 rounded-lg text-xs font-medium text-slate-300 bg-white/5 border border-white/10">
                       {skill}
                     </span>
@@ -91,9 +91,9 @@ const eduEntry = experience.find(e => e.type === 'education');
                 <div class="space-y-3">
                   {expPreview.map(exp => (
                     <div class="pl-3 border-l border-indigo-800/50">
-                      <p class="text-white text-sm font-medium">{exp.role}</p>
-                      <p class="text-indigo-400 text-xs mb-1">{exp.period}</p>
-                      <p class="text-slate-400 text-xs leading-relaxed">{exp.desc}</p>
+                      <p class="text-white text-base font-medium">{exp.role}</p>
+                      <p class="text-indigo-400 text-sm mb-1">{exp.period}</p>
+                      <p class="text-slate-400 text-sm leading-relaxed">{exp.desc}</p>
                     </div>
                   ))}
                 </div>
@@ -108,8 +108,8 @@ const eduEntry = experience.find(e => e.type === 'education');
                 <div class="space-y-3">
                   {projectPreview.map(p => (
                     <div class="pl-3 border-l border-violet-800/50">
-                      <p class="text-white text-sm font-medium">{p.name}</p>
-                      <p class="text-slate-400 text-xs">{p.desc}</p>
+                      <p class="text-white text-base font-medium">{p.name}</p>
+                      <p class="text-slate-400 text-sm">{p.desc}</p>
                     </div>
                   ))}
                 </div>
@@ -123,8 +123,8 @@ const eduEntry = experience.find(e => e.type === 'education');
                     Education
                   </h4>
                   <div class="pl-3 border-l border-sky-900/50">
-                    <p class="text-white text-sm font-medium">{eduEntry.title}</p>
-                    <p class="text-slate-400 text-xs">{eduEntry.org} · {eduEntry.period}</p>
+                    <p class="text-white text-base font-medium">{eduEntry.title}</p>
+                    <p class="text-slate-400 text-sm">{eduEntry.org} · {eduEntry.period}</p>
                   </div>
                 </div>
               )}
