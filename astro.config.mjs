@@ -21,10 +21,10 @@ export default defineConfig({
             const vcConfigPath = './.vercel/output/functions/_render.func/.vc-config.json';
             if (fs.existsSync(vcConfigPath)) {
               let content = fs.readFileSync(vcConfigPath, 'utf-8');
-              if (content.includes('"nodejs18.x"')) {
-                content = content.replace(/"runtime":\s*"nodejs18\.x"/g, '"runtime": "nodejs20.x"');
+              if (content.includes('"nodejs18.x"') || content.includes('"nodejs20.x"')) {
+                content = content.replace(/"runtime":\s*"nodejs(18|20)\.x"/g, '"runtime": "nodejs22.x"');
                 fs.writeFileSync(vcConfigPath, content);
-                console.log('✅ Patched Vercel runtime to nodejs20.x');
+                console.log('✅ Patched Vercel runtime to nodejs22.x');
               }
             }
           });
